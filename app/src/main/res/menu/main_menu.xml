@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_event" android:title="@string/ev_title" />
+    <item android:id="@+id/action_theme" android:title="@string/theme" />
+    <item android:id="@+id/action_language" android:title="@string/lang_menu" />
+    <item android:id="@+id/action_delete" android:title="@string/dost_delete_kro" />
+    <item android:id="@+id/action_help" android:title="@string/help_menu" />
+    <item android:id="@+id/action_contact" android:title="@string/ct_menu" />
+</menu>

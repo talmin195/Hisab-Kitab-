@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#121212</color>
+    <color name="card">#1E1E22</color>
+    <color name="text_primary">#ECE6F0</color>
+    <color name="text_secondary">#A1A8B5</color>
+    <color name="text_hint">#7C8494</color>
+    <color name="primary">#5C6BC0</color>
+    <color name="primary_text">#9FA8DA</color>
+    <color name="primary_light">#2A2F4F</color>
+    <color name="red">#EF5350</color>
+    <color name="green">#66BB6A</color>
+    <color name="warn_bg">#3E2A10</color>
+    <color name="warn_text">#FFB74D</color>
+</resources>
